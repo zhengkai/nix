@@ -63,6 +63,12 @@ link "conf/waybar" ".config/waybar"
 md "dev/curl"
 link "conf/dotfiles/curlrc" ".curlrc"
 
+md "dev/npm"
+NPMRC="${UHOME}/.npmrc"
+if [ ! -e "$NPMRC" ]; then
+	echo "prefix=${UHOME}/dev/npm" | "$SUDO" -u "$USER" tee "$NPMRC" &>/dev/null
+fi
+
 VENV="dev/venvs/default"
 HVENV="${UHOME}/$VEHV"
 if [ ! -e "$HVENV" ]; then
