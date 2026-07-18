@@ -18,6 +18,9 @@
       access_log /tmp/stock-access.log;
       error_log  /tmp/stock-error.log;
     '';
+    locations."/_metrics" = {
+      proxyPass = "http://127.0.0.1:22721";
+    };
     locations."/api" = {
       proxyPass = "http://127.0.0.1:22721";
       extraConfig = ''
@@ -37,7 +40,7 @@
       extraConfig = ''
 
         proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection "upgrade";
+        proxy_set_header Connection $connection_upgrade;
 
         proxy_pass_request_headers on;
         proxy_http_version 1.1;

@@ -26,6 +26,14 @@
     user = "nginx";
     group = "nginx";
 
+
+    appendHttpConfig = ''
+      map $http_upgrade $connection_upgrade {
+        default upgrade;
+        ~^$      "";
+      }
+    '';
+
     virtualHosts."anna.9farm.com" = {
       addSSL = true;
       sslCertificate = "/repo/cert/anna.9farm.com.crt";
