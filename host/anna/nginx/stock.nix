@@ -36,7 +36,7 @@
     };
 
     locations."/" = {
-      proxyPass = "http://127.0.0.1:22722/";
+      proxyPass = "http://stock.anna.9farm.com:22722/";
       extraConfig = ''
 
         proxy_set_header Upgrade $http_upgrade;
