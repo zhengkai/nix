@@ -1,4 +1,5 @@
-{ pkgs, nixpkgs-unstable, ... }:
+{ pkgs, ... }:
+# { pkgs, nixpkgs-unstable, ... }:
 
 {
   environment.systemPackages = with pkgs; [
