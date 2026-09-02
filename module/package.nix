@@ -15,6 +15,7 @@
     cmark-gfm
     colordiff
     curl
+    dig
     editorconfig-core-c
     fd
     ffmpeg
