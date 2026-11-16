@@ -1,3 +1,3 @@
 {
-	system.nixos.label = "0629_0648_bb288a0_f3_a8_d9";
+	system.nixos.label = "1116_1613_1b513ea";
 }
