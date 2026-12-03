@@ -53,7 +53,7 @@
     pyright
     python3
     ripgrep
-    silver-searcher
+    silver-searcher-ng
     socat
     stderred
     sysstat

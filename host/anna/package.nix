@@ -3,8 +3,8 @@
 {
   services.gnome.gnome-keyring.enable = true;
   environment.systemPackages = with pkgs; [
-    qq
-    wechat
+    #qq
+    #wechat
     libnotify
     xev
     foot
@@ -19,13 +19,13 @@
 
     stdenv.cc.cc.lib
     clinfo
-    intel-compute-runtime
-    intel-gmmlib
+    #intel-compute-runtime
+    #intel-gmmlib
     intel-gpu-tools
-    intel-graphics-compiler
-    intel-ocl
-    intel-oneapi-toolkit
-    level-zero
+    #intel-graphics-compiler
+    #intel-ocl
+    #intel-oneapi-toolkit
+    #level-zero
     nvtopPackages.intel
 
     libsecret

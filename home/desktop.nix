@@ -2,5 +2,5 @@
 
 {
   services.swaync.enable = true;
-  programs.vscode.enable = true;
+  #programs.vscode.enable = true;
 }

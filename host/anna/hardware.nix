@@ -56,7 +56,6 @@
     enable = true;
     extraPackages = with pkgs; [
       intel-compute-runtime
-      intel-compute-runtime.drivers
       level-zero
       intel-media-driver
       vpl-gpu-rt
