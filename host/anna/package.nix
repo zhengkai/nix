@@ -11,6 +11,8 @@
     nginx
     gvfs
 
+    chatgpt
+
     pulseaudio
 
     appimage-run
