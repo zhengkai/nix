@@ -58,6 +58,7 @@ run_clone \
 link "conf/dotfiles/other/wezterm.lua" ".config/wezterm/wezterm.lua"
 link "conf/dotfiles/gitconfig" ".gitconfig"
 link "conf/dotfiles/other/tigrc" ".config/tig/config"
+link "conf/dotfiles/other/fonts.conf" ".config/fontconfig/fonts.conf"
 link "conf/waybar" ".config/waybar"
 
 md "dev/curl"
