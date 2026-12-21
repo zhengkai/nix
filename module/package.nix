@@ -81,11 +81,5 @@
     tree-sitter
 
     yazi
-
-    (php.buildEnv {
-      extraConfig = ''
-      date.timezone = Asia/Shanghai
-      '';
-    })
   ];
 }
