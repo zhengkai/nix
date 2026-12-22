@@ -27,9 +27,9 @@
         '';
     };
     editor = false;
-    extraInstallCommands = ''
-      /run/current-system/sw/bin/sed -i '/^default /c\default windows.conf' /boot/loader/loader.conf
-      '';
+    # extraInstallCommands = ''
+      # /run/current-system/sw/bin/sed -i '/^default /c\default windows.conf' /boot/loader/loader.conf
+      # '';
   };
   boot.loader.efi.canTouchEfiVariables = true;
 
